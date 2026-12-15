@@ -181,14 +181,6 @@ proxy-groups:
   - US-DMIT-v6
   - US-VPS
   - US-Silk
-- name: JP优先
-  type: fallback
-  url: http://www.gstatic.com/generate_204
-  interval: 300
-  proxies:
-  - JP-Lvyun
-  - JP-Lvyun-v6
-  - US-DMIT
 rule-providers:
   ai:
     type: http
@@ -239,7 +231,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/yueker/rules/refs/heads/main/rules/streaming.yaml
     interval: 86400
 rules:
-- DOMAIN-SUFFIX,mursor.ottiptv.cc,JP优先
+- DOMAIN-SUFFIX,mursor.ottiptv.cc,DMIT优先
 - RULE-SET,reject,REJECT
 - RULE-SET,ai,AI
 - RULE-SET,telegram,Telegram
