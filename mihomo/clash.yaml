@@ -16,6 +16,7 @@ proxy-groups:
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 600
+  tolerance: 50
   use:
   - local
 - name: JP
@@ -120,6 +121,7 @@ proxy-groups:
 - name: AI
   type: select
   proxies:
+  - DMIT优先
   - US-Silk
   - JP-Lvyun
   use:
@@ -128,6 +130,7 @@ proxy-groups:
 - name: Proxy
   type: select
   proxies:
+  - DMIT优先
   - US
   - Fast
   - JP
@@ -145,6 +148,7 @@ proxy-groups:
 - name: Telegram
   type: select
   proxies:
+  - DMIT优先
   - US
   - Fast
   - JP
@@ -162,11 +166,21 @@ proxy-groups:
 - name: 流媒体
   type: select
   proxies:
+  - DMIT优先
   - US
   - Fast
   - JP
   use:
   - local
+- name: DMIT优先
+  type: fallback
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - US-DMIT
+  - US-DMIT-v6
+  - US-VPS
+  - US-Silk
 rule-providers:
   ai:
     type: http
