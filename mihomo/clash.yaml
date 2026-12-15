@@ -217,12 +217,12 @@ rule-providers:
     url: https://raw.githubusercontent.com/yueker/rules/refs/heads/main/rules/streaming.yaml
     interval: 86400
 rules:
+- RULE-SET,reject,REJECT
 - RULE-SET,ai,AI
+- RULE-SET,telegram,Telegram
+- RULE-SET,streaming,流媒体
+- RULE-SET,apple,Apple
+- RULE-SET,microsoft,Microsoft
 - RULE-SET,proxy,Proxy
 - RULE-SET,direct,DIRECT
-- RULE-SET,microsoft,Microsoft
-- RULE-SET,telegram,Telegram
-- RULE-SET,reject,REJECT
-- RULE-SET,apple,Apple
-- RULE-SET,streaming,流媒体
 - MATCH,Proxy
