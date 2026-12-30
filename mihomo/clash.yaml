@@ -246,7 +246,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/yueker/rules/refs/heads/main/rules/google.yaml
     interval: 86400
 rules:
-- DOMAIN-SUFFIX,mursor.ottiptv.cc,DMIT优先
+- DOMAIN-SUFFIX,mursor.ottiptv.cc,流媒体
 - RULE-SET,reject,REJECT
 - RULE-SET,ai,AI
 - RULE-SET,telegram,Telegram
