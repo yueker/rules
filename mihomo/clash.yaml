@@ -181,6 +181,15 @@ proxy-groups:
   - US-DMIT-v6
   - US-VPS
   - US-Silk
+- name: Google
+  type: select
+  proxies:
+  - US-Silk
+  - DMIT优先
+  - US-VPS
+  - US-DMIT
+  use:
+  - local
 rule-providers:
   ai:
     type: http
@@ -230,12 +239,19 @@ rule-providers:
     path: ./ruleset/streaming.yaml
     url: https://raw.githubusercontent.com/yueker/rules/refs/heads/main/rules/streaming.yaml
     interval: 86400
+  google:
+    type: http
+    behavior: classical
+    path: ./ruleset/google.yaml
+    url: https://raw.githubusercontent.com/yueker/rules/refs/heads/main/rules/google.yaml
+    interval: 86400
 rules:
 - DOMAIN-SUFFIX,mursor.ottiptv.cc,DMIT优先
 - RULE-SET,reject,REJECT
 - RULE-SET,ai,AI
 - RULE-SET,telegram,Telegram
 - RULE-SET,streaming,流媒体
+- RULE-SET,google,Google
 - RULE-SET,apple,Apple
 - RULE-SET,microsoft,Microsoft
 - RULE-SET,proxy,Proxy
