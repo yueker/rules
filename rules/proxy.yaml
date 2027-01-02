@@ -7,9 +7,6 @@ payload:
 - DOMAIN-SUFFIX,appspot.com
 - DOMAIN-SUFFIX,blogger.com
 - DOMAIN-SUFFIX,getoutline.org
-- DOMAIN-SUFFIX,gvt0.com
-- DOMAIN-SUFFIX,gvt1.com
-- DOMAIN-SUFFIX,gvt3.com
 - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 - DOMAIN-KEYWORD,google
 - DOMAIN-KEYWORD,blogspot
@@ -424,7 +421,6 @@ payload:
 - DOMAIN-SUFFIX,deepmind.com
 - DOMAIN-SUFFIX,firebaseio.com
 - DOMAIN-SUFFIX,getmdl.io
-- DOMAIN-SUFFIX,ggpht.com
 - DOMAIN-SUFFIX,gmail.com
 - DOMAIN-SUFFIX,gmodules.com
 - DOMAIN-SUFFIX,godoc.org
@@ -451,7 +447,6 @@ payload:
 - DOMAIN-SUFFIX,widevine.com
 - DOMAIN-SUFFIX,x.company
 - DOMAIN-SUFFIX,youtu.be
-- DOMAIN-SUFFIX,ytimg.com
 - DOMAIN-SUFFIX,1drv.com
 - DOMAIN-SUFFIX,1drv.ms
 - DOMAIN-SUFFIX,livefilestore.com
